@@ -83,7 +83,8 @@
 
 ## 35. **Анимация замены одного виджета другим:** Используйте `AnimatedSwitcher` с указанием разных ключей для запуска плавной анимации смены иконки.<img width="1920" height="945" alt="image" src="https://github.com/user-attachments/assets/c530fd3d-aa53-4bd8-b016-054ab4f74252" />
 
-## 36. **Кастомный ObjectKey для сущности базы:** Примените `ObjectKey` для элементов каталога, сравниваемых по набору свойств.
+## 36. **Кастомный ObjectKey для сущности базы:** Примените `ObjectKey` для элементов каталога, сравниваемых по набору свойств.<img width="1920" height="937" alt="image" src="https://github.com/user-attachments/assets/07d05a2c-594d-473a-b7b5-c596060abadc" />
+
 ## 37. **Очистка стейта дочернего виджета:** Сбросьте состояние калькулятора внутри модального окна через замену `UniqueKey`.<img width="1917" height="936" alt="image" src="https://github.com/user-attachments/assets/d969418b-61fd-4528-88f6-9ee539eb487e" />
 
 ## 38. **Поиск размера отрендеренного виджета:** С помощью `GlobalKey` и `currentContext.size` определите реальную высоту карточки в пикселях.<img width="888" height="433" alt="image" src="https://github.com/user-attachments/assets/3c277a20-fe85-4161-8186-e9e79b216b2e" />
@@ -99,7 +100,8 @@
 
 ## 42. **Плавающая нижняя шторка (Persistent BottomSheet):** Закрепите панель управления аудиоплеером над `BottomNavigationBar`.<img width="1920" height="950" alt="image" src="https://github.com/user-attachments/assets/e3a56068-ab2e-4656-bd30-469efa42277c" />
 
-## 43. **Экран с несколькими плавающими кнопками:** Разместите две кнопки действия `FloatingActionButton` в ряд с аккуратными отступами.
+## 43. **Экран с несколькими плавающими кнопками:** Разместите две кнопки действия `FloatingActionButton` в ряд с аккуратными отступами.<img width="1920" height="946" alt="image" src="https://github.com/user-attachments/assets/bc057197-e613-4bd7-9868-fe402f1d81b1" />
+
 ## 44. **Экран настроек с группированными секциями:** Сверстайте экран параметров приложения со скругленными серыми блоками настроек.<img width="1916" height="944" alt="image" src="https://github.com/user-attachments/assets/dada85b3-165b-41b4-af3d-d386ff21031b" />
 
 ## 45. **Шапка с кастомной формой выреза:** Сделайте волнообразную нижнюю границу `AppBar` с помощью свойства `shape`.<img width="1920" height="948" alt="image" src="https://github.com/user-attachments/assets/2f16147c-e246-4586-882f-95c389835a9c" />
